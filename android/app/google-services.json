@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "491133144666",
+    "project_id": "d-vista-vr-video-converter",
+    "storage_bucket": "d-vista-vr-video-converter.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:491133144666:android:4cc9ff45c01a06dce49263",
+        "android_client_info": {
+          "package_name": "com.jkapps.men.fashion.suit.photo.editor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBW-ZDptipZEbEWVCuQtMzB22wxue1qDS4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

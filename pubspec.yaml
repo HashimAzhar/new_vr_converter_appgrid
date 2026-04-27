@@ -1,0 +1,70 @@
+name: vr_converter_appsgrid
+description: "A new Flutter project."
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  get: ^4.7.3
+  flutter_svg: ^2.2.4
+  photo_manager: ^3.9.0
+  vr_player: ^0.3.0
+  panorama_viewer: ^2.0.7
+  permission_handler: ^12.0.1
+  device_info_plus: ^11.4.0
+  animate_do: ^5.1.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  gradient_borders: ^1.0.2
+  dio: ^5.9.2
+  youtube_explode_dart: ^3.0.5
+  flutter_cache_manager: ^3.4.1
+  nb_utils: ^7.0.0
+  cloud_firestore: ^6.3.0
+  firebase_core: ^4.7.0
+  google_mobile_ads: ^8.0.0
+  url_launcher: ^6.3.2
+  share_plus: ^10.1.4
+  cached_network_image: ^3.4.1
+  carousel_slider: ^5.1.2
+  http: ^1.5.0
+  google_fonts: ^8.0.2
+  in_app_purchase: ^3.2.3
+  firebase_analytics: ^12.3.0
+  flutter_launcher_icons: ^0.14.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  assets:
+    - assets/images/
+    - assets/flags/
+  fonts:
+    - family: Bruno
+      fonts:
+        - asset: assets/fonts/BrunoAceSC-Regular.ttf
+    - family: Candara
+      fonts:
+        - asset: assets/fonts/Candara.ttf
+  uses-material-design: true
+
+
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  remove_alpha_ios: true
+  image_path: "assets/images/app-icon.png" # For non-adaptive fallback
+  adaptive_icon_background: "assets/images/app-icon.png" # or a color like "#FFFFFF"
+  adaptive_icon_foreground: "assets/images/app-icon.png"
